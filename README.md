@@ -206,7 +206,7 @@ and the `mysqlserver` environment variable is now no longer supported.)_
 
 
 Configuração do pool de conexões
-=============================
+================================
 
 Verifique `application.properties` para ver quais configurações do pool de conexão podem ser ajustadas. As variáveis de ambiente associadas são prefixadas com `FINERACT_HIKARI_*`. You can find more information about specific connection pool settings (Hikari) at https://github.com/brettwooldridge/HikariCP#configuration-knobs-baby
 
